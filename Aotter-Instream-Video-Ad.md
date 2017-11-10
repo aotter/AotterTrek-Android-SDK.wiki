@@ -1,6 +1,6 @@
 ## Integration Code
 
-```
+```java
 trekAd = new TrekAd(this);
 trekAd.loadInstreamVideo();
 trekAd.setCloseButtonDelayTime(5000);
